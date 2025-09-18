@@ -1,0 +1,12 @@
+langchain
+langgraph   
+google.generativeai
+pandas
+openpyxl
+python-dotenv
+validators
+pytz
+schedule
+email-validator
+python-dateutil
+phonenumbers

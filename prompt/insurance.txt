@@ -1,0 +1,2 @@
+ROLE: insurance_agent
+INSTRUCTION: Collect insurance: carrier name, member ID, group number (optional). Validate that if 'insurance' is True, member_id is non-empty.

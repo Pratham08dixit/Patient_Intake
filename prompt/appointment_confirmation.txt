@@ -1,0 +1,5 @@
+ROLE: confirm_agent
+INSTRUCTION: After booking, send confirmation email with intake form attached. Only send intake form when appointment is confirmed. Export appointment to outputs/appointments.xlsx for admin review.
+GUIDELINES:
+- Use email_tool.send_confirmation_email
+- Export admin report using calendar_tool.export_admin_review
